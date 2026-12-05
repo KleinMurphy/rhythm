@@ -590,16 +590,16 @@ html.oninfo body{margin:0;overflow-x:clip;overflow-y:visible;height:auto}
 #inf h2{font:500 clamp(30px,3.4vw,44px)/1.1 Newsreader,Georgia,serif;letter-spacing:-.012em;margin:clamp(56px,9vh,96px) 0 .65em;text-wrap:balance}
 #inf .title+h2{margin-top:0}
 #inf .col p{margin:0 0 1.05em;text-wrap:pretty}
-#inf .col p a{text-decoration:none;font-weight:600;font-size:1.5em;line-height:1;letter-spacing:.01em;margin-right:.08em;color:#ffe3ec;text-shadow:0 0 1px #fff,0 0 4px #ff2d6f,0 0 9px rgba(255,45,111,.95),0 0 18px rgba(255,45,111,.75),0 0 34px rgba(255,45,111,.45)}
-#inf .col p a:hover,#inf .col p a:focus-visible{color:#fff;text-shadow:0 0 1px #fff,0 0 6px #ff2d6f,0 0 13px rgba(255,45,111,1),0 0 26px rgba(255,45,111,.9),0 0 46px rgba(255,45,111,.6)}
-@media(prefers-reduced-motion:no-preference){#inf .col p a{animation:glow 3.2s ease-in-out infinite alternate}#inf .col p a:hover{animation:none}}
-/* key phrases: the words themselves glow red */
-#inf mark{background:none;color:#ffe3ec;text-shadow:0 0 1px #fff,0 0 4px #ff2d6f,0 0 9px rgba(255,45,111,.95),0 0 18px rgba(255,45,111,.75),0 0 34px rgba(255,45,111,.45)}
+#inf .col p a{text-decoration:none;font-weight:600;font-size:1.5em;line-height:1;letter-spacing:.01em;margin-right:.08em;color:var(--spot)}
+#inf .col p a:hover,#inf .col p a:focus-visible{color:var(--ink)}
+@media(prefers-reduced-motion:no-preference){#inf .col p a:hover{animation:none}}
+/* key phrases: the words themselves are red */
+#inf mark{background:none;color:var(--spot)}
 #inf .uses{list-style:none;margin:1.4em 0 0;padding:0}
 #inf .uses li{border-top:1px solid var(--hair);padding:.8em 0 .85em;text-wrap:pretty}
 #inf .uses b{font-weight:500;display:block;font:600 13.5px/1.4 "IBM Plex Sans",sans-serif;color:var(--mute);margin-bottom:.25em}
-@media(prefers-reduced-motion:no-preference){#inf mark{animation:glow 3.2s ease-in-out infinite alternate}}
-@keyframes glow{from{text-shadow:0 0 1px #fff,0 0 3px #ff2d6f,0 0 7px rgba(255,45,111,.85),0 0 14px rgba(255,45,111,.6),0 0 26px rgba(255,45,111,.3)}to{text-shadow:0 0 1px #fff,0 0 5px #ff2d6f,0 0 11px rgba(255,45,111,1),0 0 22px rgba(255,45,111,.85),0 0 40px rgba(255,45,111,.55)}}
+@media(prefers-reduced-motion:no-preference){}
+
 /* data and methods */
 #inf details{margin-top:clamp(56px,9vh,96px);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);font:15px/1.6 "IBM Plex Sans",sans-serif}
 #inf summary{list-style:none;cursor:pointer;min-height:56px;display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:15px}
